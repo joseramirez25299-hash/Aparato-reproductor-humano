@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Reproductor Humano - Guía Educativa Inclusiva</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+            max-width: 800px; /* Simula A4 */
+            margin: 0 auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 { color: #2c3e50; }
+        .section { margin-bottom: 40px; padding: 20px; border: 1px solid #ddd; border-radius: 8px; }
+        .portada { text-align: center; background: linear-gradient(to bottom, #add8e6, #ffb6c1); padding: 50px; border-radius: 8px; margin-bottom: 20px; }
+        .recuadro {
+            border: 2px solid #add8e6;
+            background-color: #f0f8ff;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            position: relative;
+        }
+        .recuadro.femenino { border-color: #ffb6c1; background-color: #fff0f5; }
+        .recuadro.masculino { border-color: #add8e6; background-color: #f0f8ff; }
+        .ilustracion { text-align: center; font-style: italic; color: #666; }
+        .placeholder-img { width: 100%; max-width: 600px; height: auto; border: 1px solid #ccc; margin: 10px 0; }
+        .anotacion {
+            border: 1px dashed #ccc;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: #fff;
+            min-height: 50px;
+        }
+        .anotacion textarea {
+            width: 100%;
+            border: none;
+            resize: vertical;
+            font-family: inherit;
+            min-height: 40px;
+        }
+        .glosario ul { list-style-type: none; padding: 0; }
+        .glosario li { margin-bottom: 10px; padding: 5px; background: #f9f9f9; border-left: 4px solid #add8e6; }
+        footer { text-align: center; margin-top: 40px; padding: 20px; background: #eee; border-radius: 5px; }
+        @media print { body { max-width: none; box-shadow: none; } .anotacion textarea { display: none; } }
+        /* JS para guardar anotaciones localmente */
+        .anotacion textarea:focus { outline: none; }
+    </style>
+    <script>
+        // Simple JS para guardar anotaciones en localStorage
+        document.addEventListener('DOMContentLoaded', function() {
+            const textareas = document.querySelectorAll('.anotacion textarea');
+            textareas.forEach(function(textarea, index) {
+                const key = 'anotacion-' + index;
+                const saved = localStorage.getItem(key);
+                if (saved) {
+                    textarea.value = saved;
+                }
+                textarea.addEventListener('input', function() {
+                    localStorage.setItem(key, this.value);
+                });
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="portada">
+        <h1>Sistema Reproductor Humano</h1>
+        <p><em>Una guía educativa inclusiva sobre anatomía, variaciones y diversidad</em></p>
+        <img src="https://via.placeholder.com/600x400/ADD8E6/FFFFFF?text=Sistema+Reproductor+Humano" alt="Portada Ilustrativa" class="placeholder-img">
+        <p><strong>Autor:</strong> Guía Educativa Colaborativa | <strong>Fecha:</strong> [Inserta Fecha Actual]</p>
+        <div class="anotacion">
+            <label>Espacio para anotaciones:</label><br>
+            <textarea placeholder="Escribe tus notas aquí... (Se guardan localmente)"></textarea>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Aparato Reproductor Femenino</h2>
+        
+        <h3>Estructura Externa (Vulva)</h3>
+        <p>La vulva es la parte externa del aparato reproductor femenino, que varía naturalmente en forma, tamaño y color según la persona. Incluye los labios mayores y menores, el clítoris y la abertura vaginal. Es importante entender que no hay una "forma estándar"; todas las variaciones son normales y saludables.</p>
+        
+        <div class="recuadro femenino ilustracion">
+            <strong>Ilustración Realista:</strong> Diagrama realista de vista frontal de la vulva, mostrando labios mayores (piel suave, tonos de piel variados: claro a oscuro), labios menores asimétricos, clítoris visible. Representa un cuerpo diverso: talla media, tono de piel moreno, expresión de género femenina. Estilo: Ilustración médica realista, colores suaves (rosa pastel).
+            <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Female_reproductive_system-nl.svg/800px-Female_reproductive_system-nl.svg.png" alt="Vulva Externa" class="placeholder-img">
+            <p>(Fuente: Wikimedia Commons - Ajusta para diversidad. Descarga y sube local si prefieres.)</p>
+        </div>
+        
+        <ul>
+            <li><strong>Labios mayores:</strong> Protegen las estructuras internas; cubiertos de vello púbico natural.</li>
+            <li><strong>Clítoris:</strong> Órgano sensible con miles de terminaciones nerviosas, clave para el placer.</li>
+            <li><strong>Variaciones:</strong> Pueden ser asimétricos o de diferentes tamaños; esto es común en todas las personas.</li>
+        </ul>
+        
+        <div class="anotacion">
+            <textarea placeholder="Notas sobre estructura externa femenina..."></textarea>
+        </div>
+        
+        <h3>Estructura Interna</h3>
+        <p>El aparato interno incluye órganos como el útero, ovarios y trompas de Falopio, responsables de la ovulación, fertilización y menstruación.</p>
+        
+        <div class="recuadro femenino ilustracion">
+            <strong>Ilustración Realista:</strong> Corte sagital realista del aparato interno femenino, mostrando ovarios (óvalos pequeños), trompas de Falopio (tubos curvados), útero (forma de pera), vagina y cervix. Representa diversidad: Cuerpo de talla grande, tono de piel claro, con cicatrices post-parto visibles para realismo educativo. Estilo: Diagrama anatómico detallado, colores softblue.
+            <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Female_Reproductive_System.png/800px-Female_Reproductive_System.png" alt="Interno Femenino" class="placeholder-img">
+            <p>(Fuente: Wikimedia - Adapta para inclusión.)</p>
+        </div>
+        
+        <ul>
+            <li><strong>Ovarios:</strong> Producen óvulos y hormonas como estrógeno.</li>
+            <li><strong>Útero:</strong> Aloja al feto durante el embarazo; se expande naturalmente.</li>
+            <li><strong>Función:</strong> Ciclo menstrual varía por persona (28 días promedio, pero de 21-35 es normal).</li>
+        </ul>
+        
+        <div class="anotacion">
+            <textarea placeholder="Notas sobre estructura interna femenina..."></textarea>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Aparato Reproductor Masculino</h2>
+        
+        <h3>Estructura Externa (Pene y Escroto)</h3>
+        <p>El pene y escroto forman la parte externa, con variaciones en tamaño, forma y pigmentación. El tamaño erecto promedio es de 13-14 cm, pero la diversidad es amplia y no define la funcionalidad.</p>
+        
+        <div class="recuadro masculino ilustracion">
+            <strong>Ilustración Realista:</strong> Vista frontal y lateral realista del pene y escroto, flácido y erecto. Muestra testículos en escroto arrugado, prepucio opcional. Diversidad: Tono de piel oscuro, talla corporal atlética, expresión de género masculina. Estilo: Ilustración médica, colores suaves (azul pastel).
+            <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Male_reproductive_system-es.svg/800px-Male_reproductive_system-es.svg.png" alt="Externo Masculino" class="placeholder-img">
+            <p>(Fuente: Wikimedia - Personaliza para diversidad.)</p>
+        </div>
+        
+        <ul>
+            <li><strong>Pene:</strong> Órgano para eyaculación y micción; el glande es sensible.</li>
+            <li><strong>Escroto:</strong> Regula temperatura de los testículos (más fresco que el cuerpo).</li>
+            <li><strong>Variaciones:</strong> Curvaturas leves (como Peyronie) son comunes y no siempre problemáticas.</li>
+        </ul>
+        
+        <div class="anotacion">
+            <textarea placeholder="Notas sobre estructura externa masculina..."></textarea>
+        </div>
+        
+        <h3>Estructura Interna</h3>
+        <p>Incluye testículos, próstata y conductos, responsables de la producción de esperma y hormonas.</p>
+        
+        <div class="recuadro masculino ilustracion">
+            <strong>Ilustración Realista:</strong> Corte transversal realista, mostrando testículos (óvalos), epidídimo, vasos deferentes, próstata y uretra. Diversidad: Cuerpo de talla pequeña, tono de piel intermedio, con vello corporal variado. Estilo: Diagrama detallado, softpink para resaltar.
+            <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Male_reproductive_system-ja.svg/800px-Male_reproductive_system-ja.svg.png" alt="Interno Masculino" class="placeholder-img">
+            <p>(Fuente: Wikimedia.)</p>
+        </div>
+        
+        <ul>
+            <li><strong>Testículos:</strong> Producen esperma (millones diarios) y testosterona.</li>
+            <li><strong>Próstata:</strong> Secreto fluido para el semen; común en chequeos de salud.</li>
+            <li><strong>Función:</strong> Eyaculación promedio 2-5 ml de semen.</li>
+        </ul>
+        
+        <div class="anotacion">
+            <textarea placeholder="Notas sobre estructura interna masculina..."></textarea>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Variaciones Intersexuales</h2>
+        <p>Las variaciones intersexuales (o diferencias de desarrollo sexual) ocurren naturalmente en 1-2% de la población, afectando cromosomas, hormonas o anatomía. No son "trastornos", sino parte de la diversidad humana. Siempre consulta profesionales de salud para información personal.</p>
+        
+        <div class="recuadro ilustracion">
+            <strong>Esquema Visual:</strong> Esquema comparativo realista de variaciones: - Cromosomas XXY (Klinefelter). - Genitales ambiguos (mixto). - Hormonas variadas (CAH). Ilustraciones: Cuerpos diversos (tonos de piel variados, tallas inclusivas), con flechas explicativas. Estilo educativo, colores suaves neutros.
+            <br><img src="https://via.placeholder.com/600x400/ADD8E6/FFFFFF?text=Esquema+de+Variaciones+Intersexuales" alt="Variaciones Intersexuales" class="placeholder-img">
+            <p>(Crea con Canva o usa recursos de ISNA.org para diagramas inclusivos. Reemplaza con imagen real.)</p>
+        </div>
+        
+        <ul>
+            <li><strong>Ejemplos:</strong> Genitales que no encajan en binarios estrictos; ovarios/testículos mixtos.</li>
+            <li><strong>Importancia:</strong> Respeto a la identidad de género; cirugía solo si es deseada por la persona.</li>
+            <li><strong>Recursos:</strong> Organizaciones como InterACT para apoyo educativo.</li>
+        </ul>
+        
+        <div class="anotacion">
+            <textarea placeholder="Notas sobre variaciones intersexuales..."></textarea>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Cuerpos Diversos Ilustrados de Forma Inclusiva</h2>
+        <p>Esta sección celebra la diversidad natural en el sistema reproductor, mostrando variaciones en tallas, tonos de piel, expresiones de género y capacidades (ej. post-cirugía o con discapacidades).</p>
+        
+        <div class="recuadro ilustracion">
+            <strong>Ilustraciones Múltiples:</strong> 
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-around;">
+                <div style="width: 45%; margin: 5px;">
+                    <p><strong>Cuerpo 1: Femenino</strong> Talla grande, tono claro, post-parto.</p>
+                    <img src="https://via.placeholder.com/300x200/FFB6C1/FFFFFF?text=Cuerpo+1+Diverso" alt="Cuerpo 1" class="placeholder-img" style="width: 100%;">
+                </div>
+                <div style="width: 45%; margin: 5px;">
+                    <p><strong>Cuerpo 2: Masculino</strong> Tono oscuro, talla pequeña, trans.</p>
+                    <img src="https://via.placeholder.com/300x200/ADD8E6/FFFFFF?text=Cuerpo+2+Diverso" alt="Cuerpo 2" class="placeholder-img" style="width: 100%;">
+                </div>
+                <div style="width: 45%; margin: 5px;">
+                    <p><strong>Cuerpo 3: No binario</strong> Tono intermedio.</p>
+                    <img src="https://via.placeholder.com/300x200/FFB6C1/FFFFFF?text=Cuerpo+3+Diverso" alt="Cuerpo 3" class="placeholder-img" style="width: 100%;">
+                </div>
+                <div style="width: 45%; margin: 5px;">
+                    <p><strong>Cuerpo 4: Intersex</strong> Variación mixta.</p>
+                    <img src="https://via.placeholder.com/300x200/ADD8E6/FFFFFF?text=Cuerpo+4+Diverso" alt="Cuerpo 4" class="placeholder-img" style="width: 100%;">
+                </div>
+            </div>
+            <p>(Descripción: Ilustraciones realistas de siluetas o diagramas parciales, enfocadas en respeto y educación. Fuentes: Imágenes de stock inclusivas de Getty o crea con IA ética. Reemplaza placeholders con imágenes reales.)</p>
+        </div>
+        
+        <ul>
+            <li>Todas las formas corporales son válidas; el sistema reproductor se adapta a estilos de vida diversos.</li>
+            <li><strong>Inclusión:</strong> Reconoce identidades trans e intersexuales; el placer y salud son universales.</li>
+        </ul>
+        
+        <div class="anotacion">
+            <textarea placeholder="Notas sobre cuerpos diversos..."></textarea>
+        </div>
+    </div>
+
+    <div class="section glosario">
+        <h2>Ideas Clave y Glosario Final</h2>
+        
+        <h3>Ideas Clave</h3>
+        <ul>
+            <li>El sistema reproductor es único para cada persona; la diversidad es normal y hermosa.</li>
+            <li>Salud: Chequeos regulares, consentimiento en relaciones, y educación sobre ITS.</li>
+            <li>Inclusividad: Respeta pronombres, identidades y variaciones; evita estereotipos.</li>
+            <li>Recursos: Consulta libros como "Our Bodies, Ourselves" o sitios como Planned Parenthood
